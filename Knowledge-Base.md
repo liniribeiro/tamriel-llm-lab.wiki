@@ -58,7 +58,11 @@ After that, our documents are indexed and can be retrieved easily when queried
 
 Diagram example of the overall picture from creation to retrieval: 
 ![image](https://github.com/user-attachments/assets/89b5aa6f-6dad-4a71-a26d-b1acc3b97c39)
-![image](https://github.com/user-attachments/assets/8730f602-14a7-40ef-a73e-551a471f0bfc)
+
+> [!IMPORTANT]  
+> Click at the image to Zoom in.
+
+[ ![](https://github.com/user-attachments/assets/8730f602-14a7-40ef-a73e-551a471f0bfc) ](https://github.com/user-attachments/assets/8730f602-14a7-40ef-a73e-551a471f0bfc)
 
 
 
