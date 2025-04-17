@@ -11,7 +11,7 @@ BERT is a transformer-based encoder, this encoder was trained on a huge number o
 
 ### LLMs answers
 
-- documents -> decompose smaller chunks -> use the chunks to create the embeddings of each -> store them into a database that stores vectors and documents (vector stores or vector DBS)
+- documents -> decompose smaller chunks -> use the chunks to create the embeddings of each -> store them into a database that stores vectors and documents (vector stores or [vector DB](https://www.pinecone.io/learn/vector-database/))
 
 
 **Creation of chunks:**
