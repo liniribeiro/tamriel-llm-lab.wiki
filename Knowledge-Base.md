@@ -62,7 +62,7 @@ Diagram example of the overall picture from creation to retrieval:
 > [!IMPORTANT]  
 > Click at the image to Zoom in.
 
-[ ![](https://github.com/user-attachments/assets/8730f602-14a7-40ef-a73e-551a471f0bfc) ](https://github.com/user-attachments/assets/8730f602-14a7-40ef-a73e-551a471f0bfc)
+[ ![](https://github.com/user-attachments/assets/5a9875c9-6991-4020-a4a1-41ba29d3a66a) ](https://github.com/user-attachments/assets/5a9875c9-6991-4020-a4a1-41ba29d3a66a)
 
 
 
