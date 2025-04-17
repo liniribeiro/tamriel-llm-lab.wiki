@@ -64,5 +64,32 @@ Diagram example of the overall picture from creation to retrieval:
 
 [ ![](https://github.com/user-attachments/assets/5a9875c9-6991-4020-a4a1-41ba29d3a66a) ](https://github.com/user-attachments/assets/5a9875c9-6991-4020-a4a1-41ba29d3a66a)
 
+### Vector DBS
+
+Vector databases are powerful tools that store and index high-dimensional vectors, allowing for **efficient similarity search and retrieval**. 
+
+**FAISS (Facebook AI Similarity search)**
+- open-source vector database
+- excels in handling large-scale vector datasets and performs blazing-fast similarity searches
+- quick and accurate nearest-neighbor search
+- FAISS + Langchain = efficiently find relevant contexts from vast numbers of document providing precise answers.
+
+**Chroma**
+- created by airbnb 
+- optimized for similarity search in high-dimentional spaces  
+- Chroma + Langchain = LLMs can benefit from its capabilities and enhance their question-answering tasks
+
+**PineCone**
+- cloud-native vector database designed for similarity search
+- Focus in real-time search and recommendations
+- PineCone + Langchain: gain ability to efficiently index and retrieve vector embeddings
 
 
+Those vectors databases are key components in the knowledge retrieval architecture for LLMs. 
+They enable efficient storage, indexing and retrieval of high-dimentional vectors, empowering LLMs to find and utilize the right context to provide correct and contextually relevant answers to complex queries. 
+
+
+## Useful Links
+- [Vector databases](https://www.pinecone.io/learn/vector-database/)
+- [Knowledge Retrieval Architecture for LLM’s](https://mattboegner.com/knowledge-retrieval-architecture-for-llms/)
+- [Knowledge base and retrieval augmented llms](https://cismography.medium.com/knowledge-bases-and-retrieval-augmented-llms-a-primer-c054db532b91)
