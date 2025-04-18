@@ -94,3 +94,4 @@ They enable efficient storage, indexing and retrieval of high-dimentional vector
 - [Knowledge Retrieval Architecture for LLM’s](https://mattboegner.com/knowledge-retrieval-architecture-for-llms/)
 - [Knowledge base and retrieval augmented llms](https://cismography.medium.com/knowledge-bases-and-retrieval-augmented-llms-a-primer-c054db532b91)
 - [Building knowledge base](https://cismography.medium.com/building-a-knowledge-base-for-custom-llms-using-langchain-chroma-and-gpt4all-950906ae496d)
+- [Vector Databases with AWS](https://aws.amazon.com/what-is/vector-databases/)
