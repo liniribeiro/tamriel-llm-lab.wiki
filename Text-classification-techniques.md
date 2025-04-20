@@ -31,3 +31,10 @@ In summary: PCA is a valuable tool for text classification, especially when deal
 > [!NOTE]  
 > TF-IDF: Term frequency-inverse document frequency (TF-IDF) is a statistical measure that determines how important a word is in a document. It's used in information retrieval, machine learning, and natural language processing (NLP). 
 
+
+# SVD (Singular Value Decomposition)
+
+Singular Value Decomposition (SVD) is a powerful linear algebra technique used for dimensionality reduction, data compression, and noise reduction in various fields, including machine learning, data mining, and signal processing.
+
+- TODO: read blog post [Singular Value Decomposition for developers](https://medium.com/artificial-intelligence-ai/fordev-singular-value-decomposition-selecting-what-matters-from-text-data-part-1-77bec0748691)
+
