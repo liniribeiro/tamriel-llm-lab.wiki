@@ -28,6 +28,11 @@ Hence we try a better, optimized and parameter-efficient fine-tuning technique l
 LoRA offers a parameter-efficient alternative to traditional fine-tuning methods for LLMs like LLaMA or Falcon.
 
 LoRA tackles this challenge of large computation by employing a low-rank transformation technique, similar to [PCA](https://github.com/liniribeiro/tamriel-llm-lab/wiki/Text-classification-techniques#pcaprincipal-component-analysis) and [SVD](https://github.com/liniribeiro/tamriel-llm-lab/wiki/Text-classification-techniques#svd-singular-value-decomposition), to approximate the weight matrices of the model with lower-dimensional representations.
+This approach allows us to decompose the weight changes during fine-tuning into smaller matrices, significantly reducing the number of parameters that need to be updated. As a result, LoRA can efficiently adapt the model to a target domain and task without incurring excessive computational costs.
+
+- TODO: Continue reading blog post [fine-tune]https://cismography.medium.com/practitioners-guide-to-fine-tune-llms-for-domain-specific-use-case-part-1-4561714d874f
+
+
 
 
  
