@@ -38,3 +38,6 @@ Singular Value Decomposition (SVD) is a powerful linear algebra technique used f
 
 - TODO: read blog post [Singular Value Decomposition for developers](https://medium.com/artificial-intelligence-ai/fordev-singular-value-decomposition-selecting-what-matters-from-text-data-part-1-77bec0748691)
 
+# LoRA(Low-Rank Adaptation)
+The parameter-efficient Low-rank adaptation finetuning technique is, in a nutshell, an implicit low-rank transformation technique for large model weight matrices.
+The overall idea and concept are related to principal component analysis (PCA) and singular vector decomposition (SVD), where we approximate a high-dimensional matrix or dataset using a lower-dimensional representation. In other words, we try to find a (linear) combination of a small number of dimensions in the original feature space (or matrix) that can capture most of the information in the dataset
