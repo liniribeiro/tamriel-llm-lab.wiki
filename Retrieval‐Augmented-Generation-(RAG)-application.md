@@ -111,5 +111,5 @@ Options:
 > [!IMPORTANT]  
 > Click at the image to Zoom in.
 
-[[![](https://github.com/user-attachments/assets/174cf8d8-1a66-4856-82e3-f42a13971817))](https://github.com/user-attachments/assets/174cf8d8-1a66-4856-82e3-f42a13971817)
+[![](https://github.com/user-attachments/assets/174cf8d8-1a66-4856-82e3-f42a13971817))](https://github.com/user-attachments/assets/174cf8d8-1a66-4856-82e3-f42a13971817)
 
