@@ -108,6 +108,8 @@ Options:
 | Human Eval  | Manual review of output quality                           |
 
 
+
+### Simple flow
 > [!IMPORTANT]  
 > Click at the image to Zoom in.
 
