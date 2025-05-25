@@ -6,3 +6,8 @@ Welcome to the tamriel-llm-lab wiki!
 - [[Text classification techniques]]
 - [[Retrieval‐Augmented Generation (RAG) application]]
 - [[RAGAs]]
+
+
+---
+
+- [[Reading list]]
